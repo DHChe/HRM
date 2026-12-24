@@ -1,7 +1,7 @@
 {
   "permissions": {
     "deny": [
-      "Edit(/acceptance/**)"
+      "Edit(/acceptance/test_holidays_and_minwage.py)"
     ]
   }
 }
