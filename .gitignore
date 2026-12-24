@@ -1,2 +1,6 @@
 # graft's local graph cache — regenerable, not committed (run `graft build`).
 /graft/
+
+# 자동으로 생기는 파일
+__pycache__/
+.DS_Store
