@@ -25,6 +25,7 @@ if ! command -v uv >/dev/null 2>&1; then
 fi
 
 check "입사·퇴사 서류 테스트" uv run .claude/skills/hr-onoffboarding-docs/scripts/test_onoff.py
+check "완료 확인 테스트: 공휴일 기한과 최저임금" uv run acceptance/test_holidays_and_minwage.py
 
 if [ -n "$failed" ]; then
   echo
